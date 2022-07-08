@@ -56,6 +56,29 @@ Right now we have a function-full mall explorer:
 
 But it's really not user friendly. Could do a lot better with not too much effort. This is a view component kind of work though.
 
+## Smarter default save name
+
+<img width="190" alt="image" src="https://user-images.githubusercontent.com/1906276/178056222-8a118d11-47a9-4d6a-a0e9-10783f31c770.png">
+
+Save name default could be an aggregate of all string arguments. In this case could be:
+
+```
+fitted_model=poo_1,fvs=test_fvs
+```
+
+or 
+
+```
+poo_1__test_fvs
+```
+
+and dynamically change as the user changes `fitted_model` and `fvs`.
+
+Again here, as in any dynamic handling of smart defaults in a GUI's form, we need to consider what should happen if the user enters an explicit value (we probably should deactivate the dynamic smart default).
+
+Further, in this particular case, we know that not entering a save name (in reality, "entering an empty string") has the effect of indicating that the result of the computation shouldn't be saved.
+* We should make it easy to change the default to "save with a default name"
+* We could consider a more obvious UX that includes a checkbox (titled "Save"), with a default made only if the user actually wants to save
 
 
 # Code
