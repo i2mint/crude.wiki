@@ -8,6 +8,8 @@ Need to have an "encapsulated" learner maker view instead of having it in the fl
 
 <img width="148" alt="image" src="https://user-images.githubusercontent.com/1906276/178047538-515c3e19-b5b7-4fbb-83c1-841771748591.png">
 
+### Generalization
+
 What I said above is applied to `action=CREATE` and `kind=LEARNER`, but the same goes for any `(action, kind)` pair. 
 Kinds like chunkers, featurizers, or models, and actions like the CRUD ones. 
 
