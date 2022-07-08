@@ -29,6 +29,34 @@ but also choose to go to a view with more possibilities:
 * more information on the learners (characteristics)
 * the possibility to create new learners (by uploading a file or creating one with a factory)
 
+## Defaults (and a common smart default pattern)
+
+<img width="233" alt="image" src="https://user-images.githubusercontent.com/1906276/178054298-0d9d6e3d-37f4-4583-a2f6-9b501330c7ab.png">
+
+Should have a better `chk_size` default.
+
+`chk_step` should have `chk_size` as default -- in python, you do that by setting `chk_step=None` and doing `chk_step = chk_step or chk_size`, but we need a way to implement this common smart default pattern in a GUI. More appropriate in a GUI would be to update the value of `chk_step` to be equal to `chk_size`. Problem with that is that if we then modify `chk_step` manually, we should make sure to turn of the "equal to chk_size" synching. Another way would be to display "equal to chk_size" as a default, or something like that...
+
+## Hiding or soft-hiding arguments
+
+<img width="218" alt="image" src="https://user-images.githubusercontent.com/1906276/178055027-a852126f-6cd1-408e-99cd-86cb13fe151a.png">
+
+
+Perhaps we should hide the Method argument.
+
+Another possibility; making it visible, for information, but disabling it (greying it out and making it immutable), with the possibility of activating it if the user really wants to. This allows the user to focus on what's important, but still have the possibility of more information and configuration. 
+
+Another way to achieve this would be to hide all "extra configs" in a collapsable element. This liberates visual noise, but allow the user to voluntarily see and/or edit the "extras". 
+
+## Store and mall views
+
+Right now we have a function-full mall explorer:
+
+<img width="243" alt="image" src="https://user-images.githubusercontent.com/1906276/178055839-02e21f56-60f7-4678-975c-e5a623bacf64.png">
+
+But it's really not user friendly. Could do a lot better with not too much effort. This is a view component kind of work though.
+
+
 
 # Code
 
