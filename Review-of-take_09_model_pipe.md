@@ -17,7 +17,7 @@ A backend proposal is to have an (meshed?) object that manages a given kind.
 
 This manager has a store (appropriate for that kind and context) along with sets of associated object/functions (possibly linked to specific CRUD methods of the store). In the example above, we could have a pickle store for learners, but to the creation of learners is associated a list of learner producers (i.e. factories; here just the classes themselves: Minmaxscaler, Standardscaler, Pca) that can subsequently be rendered to insert new objects in the store. 
 
-Other examples of objects that could be associated to stores:
+Other examples of objects that could be associated to kinds:
 * producers (e.g. classes or factory methods/functions or deserializers/transformers that can transform uploaded bytes, say, into an object of needed kind)
 * consumers (other objects/functions that can be use these stored objects), of which
     * object analyzers (produces some information about the stored objects)
